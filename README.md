@@ -1,6 +1,6 @@
 # KALE OPS
 
-**Industrial Operations · ERP Integration · Operational Traceability**
+**Integrated Industrial Operations · ERP Data Exchange · Digital Transformation**
 
 [English](#english) · [Türkçe](#türkçe)
 
@@ -32,16 +32,24 @@ KALE OPS works alongside the primary ERP system. Current ERP data exchange uses 
 
 ### Capabilities
 
-| Area | Scope |
+**111 documented functions across 12 capability areas.**
+
+| Capability area | Selected functions |
 | --- | --- |
-| Production | Production records, formulation versions, material reservations and consumption tracking |
-| Inventory | Material master data, stock records and location-based visibility |
-| Formulations | Versioned recipes, material lists and document preparation |
-| Quality and laboratory | Test definitions, shared daily test records, result history and shift reporting |
-| Internal logistics | Dispatch and receipt confirmation, internal transport documents and shipment reports |
-| Weighing | Vehicle weighing records and links to internal shipments |
-| ERP data exchange | File-based import and validation of master data and stock reports |
-| Governance | Role-based access, scoped permissions and audit records |
+| **Production execution** | Draft and planned production records · Material requirements calculated per production record · Corrections preserve previous values and reverse prior movements |
+| **Formulation lifecycle** | Recipe families and reusable shared recipes · Preferred approved version · Recipe-level and family-level printable technical sheets |
+| **Multi-stage manufacturing** | Intermediate products as formulation inputs · Site-specific applicability of recipe versions · Unified family workspace with recipe, quality and rheometer records |
+| **Inventory and reservations** | Opening balance selected from imported stock snapshots · Recalculation when batch or version changes · Authorized release of held output |
+| **Material and location master data** | Raw material, intermediate and finished product cards · Multi-site and warehouse definitions · Search and filtering by material and location |
+| **ERP data exchange and stock visibility** | Spreadsheet import of material lists and stock reports · Unit normalization for supported units · Warnings for incomplete stock coverage and problematic rows |
+| **Internal logistics** | Draft dispatch preparation · Route-based weighing rules · Unique internal document numbering |
+| **Weighbridge and transport documentation** | Vehicle entry and exit weighing · Duplicate or unusual weight review with reason · Reasoned unlinking and cancellation of weighing records |
+| **Quality and technical evidence** | Configurable quality test definitions and limits · Reasoned corrections with historical results · Independent authorization for trial-material release |
+| **Digital laboratory** | Shared spreadsheet-style laboratory workspace · Shift-aware editing and reasoned overrides · Shift reports distinguishing new tests from updates |
+| **Operational reporting** | Date-range and date-basis shipment reporting · Pallet discrepancy summaries · Scheduled laboratory shift-report delivery |
+| **Governance and work environment** | Configurable role and permission templates · Critical-operation audit history · Connection and application-update notifications |
+
+**[Explore the full capability catalogue →](docs/capabilities-en.md)**
 
 Internal transport documents are operational records, not statutory electronic dispatch documents.
 
@@ -70,15 +78,28 @@ Suppose a manufacturing site needs to transfer a batch of material to another in
 
 **Project stage:** Active development, with operational modules already implemented.
 
-### Capability status
+### Capability landscape
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/status-en-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/status-en-light.svg">
-  <img alt="Capability status" src="assets/status-en-light.svg" width="800">
+  <img alt="Documented capability areas" src="assets/status-en-light.svg" width="800">
 </picture>
 
-Implemented refers to features described as available in current project documentation. Development objectives are not released capabilities. This is not an independent acceptance or performance assessment.
+The graphic counts individual documented functions, not modules or completion percentages. The detailed catalogue distinguishes available workflows from future objectives. Status is based on project and test documentation, not an independent acceptance or performance assessment.
+
+
+
+#### Development objectives
+
+| Area | Objective |
+| --- | --- |
+| Formulation expansion | Spreadsheet-based recipe import, variation and trial-session workflows, deeper multi-stage chain visualization. |
+| Integrated inventory visibility | Complete the shared stock view and connect internal dispatch movements to the independent stock ledger. |
+| Material requirements planning | Consolidate material demand across recipes, deduct usable local stock, estimate additional batch needs and propose transfers. |
+| ERP reconciliation | Compare independent production and stock records with ERP snapshots; flag missing, duplicate or inconsistent records and consumption differences. |
+| Enterprise reporting and alerts | Cross-process reports, configurable tolerances, exception review and consolidated operational alerts. |
+| Future integration options | Assess automated read-only ERP synchronization if access becomes available; evaluate deeper field-device workflows. |
 
 **Last reviewed:** December 13, 2026
 <!-- PUBLIC-STATUS:END -->
@@ -122,16 +143,24 @@ KALE OPS ana ERP sisteminin yanında çalışır. Mevcut ERP veri alışverişi 
 
 ### Yetenekler
 
-| Alan | Kapsam |
+**12 yetenek alanında 111 belgelenmiş işlev.**
+
+| Yetenek alanı | Öne çıkan işlevler |
 | --- | --- |
-| Üretim | Üretim kayıtları, reçete versiyonları, malzeme rezervasyonu ve tüketim takibi |
-| Stok | Malzeme ana verileri, stok kayıtları ve konum bazlı görünürlük |
-| Reçeteler | Versiyonlu reçeteler, malzeme listeleri ve belge hazırlama |
-| Kalite ve laboratuvar | Test tanımları, ortak günlük test kayıtları, sonuç geçmişi ve vardiya raporları |
-| İç lojistik | Gönderim ve teslim onayı, iç sevk belgeleri ve sevkiyat raporları |
-| Tartım | Araç kantar kayıtları ve iç sevkiyatlarla ilişkilendirme |
-| ERP veri alışverişi | Ana veri ve stok raporlarının dosya tabanlı aktarımı ve doğrulanması |
-| Yönetişim | Rol bazlı erişim, kapsamlı yetkilendirme ve denetim kayıtları |
+| **Üretim operasyonları** | Taslak ve planlı üretim kayıtları · Üretim kaydı bazında malzeme ihtiyacı hesabı · Önceki değerleri ve ters hareketleri koruyan düzeltmeler |
+| **Reçete yaşam döngüsü** | Reçete aileleri ve ortak reçetelerin yeniden kullanımı · Tercih edilen onaylı versiyon · Reçete ve aile bazında yazdırılabilir teknik föyler |
+| **Çok aşamalı üretim** | Yarı mamullerin reçete girdisi olarak kullanılması · Reçete versiyonlarının şube bazında uygulanabilirliği · Reçete, kalite ve reometre kayıtlarını birleştiren aile çalışma alanı |
+| **Stok ve rezervasyon** | Aktarılan stok fotoğraflarından başlangıç bakiyesi seçimi · Batch veya versiyon değiştiğinde yeniden hesaplama · Yetkili kalite serbest bırakma |
+| **Malzeme ve konum ana verileri** | Hammadde, yarı mamul ve mamul stok kartları · Çoklu şube ve depo tanımları · Malzeme ve konum bazlı arama ve filtreleme |
+| **ERP veri aktarımı ve stok görünürlüğü** | Stok kartı listelerinin ve stok raporlarının tablo dosyasıyla aktarımı · Desteklenen birimlerde miktar standardizasyonu · Eksik stok kapsamı ve sorunlu satır uyarıları |
+| **İç lojistik ve sevkiyat** | Taslak sevkiyat hazırlama · Güzergâh bazlı tartım kuralları · Benzersiz iç belge numaralandırma |
+| **Kantar ve taşıma belgeleri** | Araç giriş ve çıkış tartımları · Mükerrer veya olağan dışı tartımın gerekçeli incelenmesi · Kantar bağlantısı kaldırma ve gerekçeli iptal |
+| **Kalite ve teknik kanıtlar** | Tanımlanabilir kalite testleri ve limitler · Geçmiş sonuçları koruyan gerekçeli düzeltmeler · Deneme malzemesi için bağımsız serbest bırakma yetkisi |
+| **Dijital laboratuvar** | Ortak tablo benzeri laboratuvar çalışma alanı · Vardiya bazlı düzenleme ve gerekçeli değişiklik · Yeni testleri güncellemelerden ayıran vardiya raporları |
+| **Operasyonel raporlama** | Tarih aralığı ve tarih esası bazında sevkiyat raporu · Palet farkı özetleri · Laboratuvar vardiya raporlarının zamanlanmış gönderimi |
+| **Yönetişim ve dijital çalışma ortamı** | Düzenlenebilir rol ve yetki şablonları · Kritik işlemler için denetim geçmişi · Bağlantı ve uygulama güncelleme bildirimleri |
+
+**[Tüm yetenek kataloğunu incele →](docs/capabilities-tr.md)**
 
 İç sevk belgeleri operasyonel kayıtlardır; resmî e-irsaliye niteliği taşımaz.
 
@@ -160,15 +189,28 @@ Bir üretim tesisinin başka bir iç konuma malzeme aktarması gerektiğini vars
 
 **Proje durumu:** Aktif geliştirme; operasyonel modüller uygulanmış durumda.
 
-### Yetenek durumu
+### Yetenek haritası
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/status-tr-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/status-tr-light.svg">
-  <img alt="Yetenek durumu" src="assets/status-tr-light.svg" width="800">
+  <img alt="Belgelenmiş yetenek alanları" src="assets/status-tr-light.svg" width="800">
 </picture>
 
-Uygulandı ifadesi, güncel proje dokümantasyonunda kullanılabilir olarak tanımlanan işlevleri belirtir. Geliştirme hedefleri yayımlanmış yetenek değildir. Bu değerlendirme bağımsız kabul veya performans testi değildir.
+Grafikte modül sayısı veya tamamlanma yüzdesi değil, belgelenmiş ayrı işlevlerin sayısı gösterilir. Ayrıntılı katalog mevcut iş akışlarını gelecek hedeflerinden ayırır. Durum, proje ve test dokümantasyonuna dayanır; bağımsız kabul veya performans testi değildir.
+
+
+
+#### Geliştirme hedefleri
+
+| Alan | Hedef |
+| --- | --- |
+| Reçete kapsamının genişletilmesi | Excel tabanlı reçete aktarımı, varyasyon ve deneme oturumları, daha kapsamlı çok aşamalı zincir görünümü. |
+| Bütünleşik stok görünürlüğü | Ortak stok görünümünün tamamlanması ve iç sevkiyat hareketlerinin bağımsız stok defterine bağlanması. |
+| Hammadde ihtiyaç planlama | Reçeteler arasında ihtiyacın konsolidasyonu, kullanılabilir yerel stokun düşülmesi, ek batch ihtiyacının hesaplanması ve transfer önerileri. |
+| ERP mutabakatı | Bağımsız üretim ve stok kayıtlarını ERP fotoğraflarıyla karşılaştırma; eksik, mükerrer veya tutarsız kayıtları ve sarf farklarını işaretleme. |
+| Kurumsal raporlama ve uyarılar | Süreçler arası raporlar, yapılandırılabilir toleranslar, istisna değerlendirmesi ve bütünleşik operasyon uyarıları. |
+| İleri entegrasyon seçenekleri | Erişim imkânı oluşursa otomatik salt okunur ERP senkronizasyonunu değerlendirme; saha cihazı iş akışlarını genişletme. |
 
 **Son inceleme:** 13 Aralık 2026
 <!-- PUBLIC-STATUS-TR:END -->
