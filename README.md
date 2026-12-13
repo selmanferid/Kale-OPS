@@ -5,9 +5,9 @@
 [English](#english) · [Türkçe](#türkçe)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ecosystem-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/ecosystem-en-light.svg">
-  <img alt="KALE TECHNOLOGY project family: KALE AI, KALE OPS and KALE QMS" src="assets/ecosystem-en-light.svg" width="800">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/kale-technology-family-v2-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/kale-technology-family-v2-en-light.svg">
+  <img alt="KALE TECHNOLOGY project family: KALE AI, KALE OPS and KALE QMS" src="assets/kale-technology-family-v2-en-light.svg" width="800">
 </picture>
 
 [KALE AI](https://github.com/selmanferid/kale-ai-project) · **KALE OPS** · [KALE QMS](https://github.com/selmanferid/Kale-QMS)
@@ -126,6 +126,14 @@ The graphic counts individual documented functions, not modules or completion pe
 ---
 
 ## Türkçe
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/kale-technology-family-v2-tr-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/kale-technology-family-v2-tr-light.svg">
+  <img alt="KALE TECHNOLOGY proje ailesi: KALE AI, KALE OPS ve KALE QMS" src="assets/kale-technology-family-v2-tr-light.svg" width="800">
+</picture>
+
+[KALE AI](https://github.com/selmanferid/kale-ai-project) · **KALE OPS** · [KALE QMS](https://github.com/selmanferid/Kale-QMS)
 
 KALE OPS, mevcut kurumsal kaynak planlama (ERP) sistemlerini tamamlamak amacıyla geliştirilen endüstriyel operasyon ve karar destek platformudur. Üretim kayıtlarını, stokları, iç lojistik süreçlerini ve kalite iş akışlarını ortak bir operasyon ortamında bir araya getirir.
 
